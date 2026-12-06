@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(cors());
 
 const client = 
-new MongoClient("mongodb+srv://realprojectdata:r93o2RC5qIndlalf@cluster0.2hq1sxb.mongodb.net/");
+new MongoClient(process.env.MONGODB_URL);
 
 export async function connectToMongoDB() {
   try {
